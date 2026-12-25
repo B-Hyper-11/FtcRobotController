@@ -16,6 +16,7 @@ public class ControllerPractice  extends OpMode {
         //runs 50x per second
         double speedForward = -gamepad1.left_stick_y / 2.0;
         double difference = gamepad1.left_stick_x-gamepad1.right_stick_x;
+        boolean bumper = gamepad1.leftBumperWasPressed();
         telemetry.addData("x", gamepad1.left_stick_x);
         telemetry.addData("y", speedForward);
         telemetry.addData("a", gamepad1.a);

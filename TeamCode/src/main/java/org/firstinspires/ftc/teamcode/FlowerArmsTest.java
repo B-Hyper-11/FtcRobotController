@@ -12,7 +12,7 @@ public class FlowerArmsTest extends OpMode {
 
     //makes it so that if a is pressed, arms go up, press again and arms go down
     boolean toggle_state=false;
-    boolean has_pressed_a=false;
+    boolean has_pressed_y=false;
     /*
     notes for next time
     1. separate raise and reset
@@ -26,14 +26,14 @@ public class FlowerArmsTest extends OpMode {
     @Override
     public void loop(){
         //switches toggle state and sets has pressed a to true
-        if(gamepad1.a && !has_pressed_a){
+        if(gamepad1.y && !has_pressed_y){
             toggle_state=!toggle_state;
-            has_pressed_a=true;
+            has_pressed_y=true;
         }
 
         //when has pressed a is false
-        if(!gamepad1.a){
-            has_pressed_a=false;
+        if(!gamepad1.y){
+            has_pressed_y=false;
         }
 
         //uses toggle state to switch arm position
@@ -44,8 +44,6 @@ public class FlowerArmsTest extends OpMode {
             arms.resetArms();
         }
     }
-    @Override
-    public void init(){
-        //hold to raise slower
+
     }
-}
+
