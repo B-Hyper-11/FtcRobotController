@@ -43,7 +43,27 @@ public class FlowerArmsTest extends OpMode {
         }else{
             arms.resetArms();
         }
+        //make this one go up
+        if (gamepad1.right_bumper){
+            arms.setLeftArm(0);
+            arms.setRightArm(0);
+        }
+        //make this one go down
+        if(gamepad1.left_bumper){
+            arms.setLeftArm(0);
+            arms.setRightArm(0);
+        }
+        //controlled up
+        if(gamepad1.right_trigger > 0){
+            arms.rotateLeftArm(gamepad1.right_trigger * -20);
+            arms.rotateRightArm(gamepad1.right_trigger * 20);
+        }
+        //controlled down
+        if(gamepad1.left_trigger > 0){
+            arms.rotateLeftArm(gamepad1.left_trigger * 20);
+            arms.rotateRightArm(gamepad1.left_trigger * -20);
+        }
     }
+    
 
     }
-

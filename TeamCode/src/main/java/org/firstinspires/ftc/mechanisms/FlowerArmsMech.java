@@ -18,6 +18,12 @@ public class FlowerArmsMech {
     public void setRightArm(double pos){
         rightArm.setPosition(pos);
     }
+    public void rotateLeftArm(double rate){
+        leftArm.setPosition((leftArm.getPosition()+1 * rate));
+    }
+    public void rotateRightArm(double rate){
+        rightArm.setPosition((rightArm.getPosition()+1 * rate));
+    }
 
     public void resetArms(){
         leftArm.setPosition(0);
