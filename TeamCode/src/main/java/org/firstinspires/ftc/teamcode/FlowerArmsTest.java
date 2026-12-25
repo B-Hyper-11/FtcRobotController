@@ -13,7 +13,11 @@ public class FlowerArmsTest extends OpMode {
     //makes it so that if a is pressed, arms go up, press again and arms go down
     boolean toggle_state=false;
     boolean has_pressed_a=false;
-
+    /*
+    notes for next time
+    1. separate raise and reset
+    2. add slow raise and slow lower
+     */
     @Override
     public void init(){
         arms.init(hardwareMap);
@@ -39,5 +43,9 @@ public class FlowerArmsTest extends OpMode {
         }else{
             arms.resetArms();
         }
+    }
+    @Override
+    public void init(){
+        //hold to raise slower
     }
 }
