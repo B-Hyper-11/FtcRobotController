@@ -1,9 +1,7 @@
-package org.firstinspires.ftc.teamcode;
+package org.firstinspires.ftc.mechanisms;
 
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
-
-import org.firstinspires.ftc.mechanisms.FlowerArmsMech;
 
 @TeleOp(name="FlowerArmsTest", group="Test")
 public class FlowerArmsTest extends OpMode {
@@ -64,6 +62,6 @@ public class FlowerArmsTest extends OpMode {
             arms.rotateRightArm(gamepad1.left_trigger * -20);
         }
     }
-    
+
 
     }
