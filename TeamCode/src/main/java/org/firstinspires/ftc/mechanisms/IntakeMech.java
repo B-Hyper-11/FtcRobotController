@@ -2,6 +2,6 @@ package org.firstinspires.ftc.mechanisms;
 
 import com.qualcomm.robotcore.hardware.DcMotor;
 
-public class InputMech {
+public class IntakeMech {
     private DcMotor in;
 }
